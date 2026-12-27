@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "cergifskins",
+  "version": "${version}",
+  "name": "Cergif Skins",
+  "description": "Клиентский интерфейс, каталог и библиотека пользовательских текстур для Minecraft 1.16.5 Fabric.",
+  "authors": [
+    "Cergif Skins community port"
+  ],
+  "license": "See bundled LICENSE_cergif-skins",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.cergif.skins.CSkins"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.11.7",
+    "minecraft": "1.16.5",
+    "java": ">=8",
+    "fabric": "*"
+  }
+}
